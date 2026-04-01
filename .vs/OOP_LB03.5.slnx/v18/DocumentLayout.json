@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "I:\\University\\OOP\\OOP_LB03.5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D44431C2-ED8F-4EA3-A456-238FC97041A3}|OOP_LB03.5\\OOP_LB03.5.csproj|i:\\university\\oop\\oop_lb03.5\\oop_lb03.5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44431C2-ED8F-4EA3-A456-238FC97041A3}|OOP_LB03.5\\OOP_LB03.5.csproj|solutionrelative:oop_lb03.5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44431C2-ED8F-4EA3-A456-238FC97041A3}|OOP_LB03.5\\OOP_LB03.5.csproj|i:\\university\\oop\\oop_lb03.5\\oop_lb03.5\\array.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44431C2-ED8F-4EA3-A456-238FC97041A3}|OOP_LB03.5\\OOP_LB03.5.csproj|solutionrelative:oop_lb03.5\\array.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44431C2-ED8F-4EA3-A456-238FC97041A3}|OOP_LB03.5\\OOP_LB03.5.csproj|i:\\university\\oop\\oop_lb03.5\\oop_lb03.5\\money.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44431C2-ED8F-4EA3-A456-238FC97041A3}|OOP_LB03.5\\OOP_LB03.5.csproj|solutionrelative:oop_lb03.5\\money.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44431C2-ED8F-4EA3-A456-238FC97041A3}|OOP_LB03.5\\OOP_LB03.5.csproj|i:\\university\\oop\\oop_lb03.5\\oop_lb03.5\\billstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44431C2-ED8F-4EA3-A456-238FC97041A3}|OOP_LB03.5\\OOP_LB03.5.csproj|solutionrelative:oop_lb03.5\\billstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BillStack.cs",
+              "DocumentMoniker": "I:\\University\\OOP\\OOP_LB03.5\\OOP_LB03.5\\BillStack.cs",
+              "RelativeDocumentMoniker": "OOP_LB03.5\\BillStack.cs",
+              "ToolTip": "I:\\University\\OOP\\OOP_LB03.5\\OOP_LB03.5\\BillStack.cs",
+              "RelativeToolTip": "OOP_LB03.5\\BillStack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:51:26.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Money.cs",
+              "DocumentMoniker": "I:\\University\\OOP\\OOP_LB03.5\\OOP_LB03.5\\Money.cs",
+              "RelativeDocumentMoniker": "OOP_LB03.5\\Money.cs",
+              "ToolTip": "I:\\University\\OOP\\OOP_LB03.5\\OOP_LB03.5\\Money.cs",
+              "RelativeToolTip": "OOP_LB03.5\\Money.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwB8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:50:06.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Array.cs",
+              "DocumentMoniker": "I:\\University\\OOP\\OOP_LB03.5\\OOP_LB03.5\\Array.cs",
+              "RelativeDocumentMoniker": "OOP_LB03.5\\Array.cs",
+              "ToolTip": "I:\\University\\OOP\\OOP_LB03.5\\OOP_LB03.5\\Array.cs",
+              "RelativeToolTip": "OOP_LB03.5\\Array.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA9wCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T11:24:37.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "I:\\University\\OOP\\OOP_LB03.5\\OOP_LB03.5\\Program.cs",
+              "RelativeDocumentMoniker": "OOP_LB03.5\\Program.cs",
+              "ToolTip": "I:\\University\\OOP\\OOP_LB03.5\\OOP_LB03.5\\Program.cs",
+              "RelativeToolTip": "OOP_LB03.5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T11:20:55.383Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

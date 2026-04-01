@@ -1,0 +1,7 @@
+I:\University\OOP\OOP_LB03.5\OOP_LB03.5\bin\Debug\OOP_LB03.5.exe.config
+I:\University\OOP\OOP_LB03.5\OOP_LB03.5\bin\Debug\OOP_LB03.5.exe
+I:\University\OOP\OOP_LB03.5\OOP_LB03.5\bin\Debug\OOP_LB03.5.pdb
+I:\University\OOP\OOP_LB03.5\OOP_LB03.5\obj\Debug\OOP_LB03.5.csproj.AssemblyReference.cache
+I:\University\OOP\OOP_LB03.5\OOP_LB03.5\obj\Debug\OOP_LB03.5.csproj.CoreCompileInputs.cache
+I:\University\OOP\OOP_LB03.5\OOP_LB03.5\obj\Debug\OOP_LB03.5.exe
+I:\University\OOP\OOP_LB03.5\OOP_LB03.5\obj\Debug\OOP_LB03.5.pdb
