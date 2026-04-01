@@ -1,3 +1,4 @@
 <Solution>
-  <Project Path="OOP_LB03.5/OOP_LB03.5.csproj" />
+  <Project Path="OOP_LB03.5/OOP_LB03.5.csproj" Id="d44431c2-ed8f-4ea3-a456-238fc97041a3" />
+  <Project Path="Test/Test.csproj" Id="44054d9c-df12-48aa-92a5-7824ff125f93" />
 </Solution>

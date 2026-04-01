@@ -6,7 +6,7 @@ namespace OOP_LB03_5
     {   
         private int MAX_LENGTH = 100;
 
-        private int length;
+        private int _length;
         private T[] _array;
 
         public Array() { }
@@ -14,7 +14,7 @@ namespace OOP_LB03_5
         {
             if (length > MAX_LENGTH)  length = MAX_LENGTH;
 
-            this.length = length;
+            this._length = length;
             this._array = new T[length];
         }
 
@@ -35,7 +35,7 @@ namespace OOP_LB03_5
 
         public int ArrLength()
         {
-            return GetArray().Length;
+            return _length;
         }
 
         //Абстрактний метод

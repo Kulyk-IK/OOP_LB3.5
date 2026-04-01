@@ -3,7 +3,7 @@ using System;
 using System.Linq;
 using System.Xml.Serialization;
 
-namespace OOP_LB03._5
+namespace OOP_LB03_5
 {
     public class Money : Array<BillStack>
     {

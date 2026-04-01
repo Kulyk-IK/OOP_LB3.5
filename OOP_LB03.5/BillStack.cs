@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace OOP_LB03._5
+namespace OOP_LB03_5
 {
     public enum Nominal { ONE = 1, TWO = 2, FIVE = 5, TEN = 10, TWENTY = 20, FIFTY = 50, ONE_HUNDRED = 100, TWO_HUNDRED = 200, FIVE_HUNDRED = 500, ONE_THOUSAND = 1000};
 
