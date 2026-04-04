@@ -5,7 +5,7 @@ using System.Xml.Serialization;
 
 namespace OOP_LB03_5
 {
-    public class Money : Array<BillStack>
+    public class Money : Array
     {
         public Money() : base(Enum.GetNames(typeof(Nominal)).Length)
         {
@@ -15,9 +15,9 @@ namespace OOP_LB03_5
         {
         }
 
-        public Money(Money other) : base(other.ArrLength())
+        public Money(Money other) : base(other.Length)
         {
-            for (int i = 0; i < other.ArrLength(); i++)
+            for (int i = 0; i < other.Length; i++)
             {
                 base[i] = other[i];
             }
@@ -54,31 +54,11 @@ namespace OOP_LB03_5
             return "Гаманець: [\n  " + string.Join(",\n  ", array.Select(x => x.ToString())) + "\n]";
         }
 
-        public override void Read()
-        {
-            var array = this.GetArray();
-
-            for (int i = 0; i < array.Length; i++)
-            {
-                Console.WriteLine(array[i].ToString());
-
-                Console.WriteLine("Хочете змінити кількість купюр? Y/y");
-                string choice = Console.ReadLine();
-
-                if (choice.Equals("y", StringComparison.OrdinalIgnoreCase))
-                {
-                    Console.WriteLine("Введіть нову кількість купюр: ");
-                    int newCount = int.Parse(Console.ReadLine());
-                    array[i].count = newCount;
-                }
-            }
-        }
-
         public static Money operator +(Money left, Money right)
         {
-            Money newMoney = new Money(right.ArrLength());
+            Money newMoney = new Money(right.Length);
 
-            for (int i = 0; i < right.ArrLength(); i++)
+            for (int i = 0; i < right.Length; i++)
             {
                 BillStack temp = right[i];
                 temp.count += left[i].count;
@@ -91,9 +71,9 @@ namespace OOP_LB03_5
 
         public static Money operator -(Money left, Money right)
         {
-            Money newMoney = new Money(right.ArrLength());
+            Money newMoney = new Money(right.Length);
 
-            for (int i = 0; i < right.ArrLength(); i++)
+            for (int i = 0; i < right.Length; i++)
             {
                 BillStack temp = right[i];
                 temp.count -= left[i].count;
